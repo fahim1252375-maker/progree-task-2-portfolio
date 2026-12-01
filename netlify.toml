@@ -1,0 +1,4 @@
+[build]
+  publish = "."
+
+# The site is plain HTML, CSS and JavaScript; no build command is required.
